@@ -1,5 +1,6 @@
 # Databricks notebook source
 # range
-spark.range(10)
+df = spark.range(10)
 
 ## change
+display(df)

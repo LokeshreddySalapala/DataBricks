@@ -1,0 +1,9 @@
+targets:
+  dev:
+    permissions:
+      - group_name: da_grp
+        level: CAN_RUN
+      - group_name: da_grp
+        level: CAN_VIEW
+      
+        
