@@ -22,4 +22,4 @@ targets:
   qa: 
     default: false
     workspace:
-      host: https://adb-7405618595939730.10.azuredatabricks.net/
+      host: https://adb-7405607218498772.12.azuredatabricks.net/
